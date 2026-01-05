@@ -1,0 +1,229 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+* {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  cursor: pointer;
+}
+:root {
+  --color_text-light: #c2a68c;
+  --color_text-dark: rgb(24, 1, 60);
+}
+body {
+  background-color: #fbf3d1;
+}
+header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 100px;
+  background-color: rgb(56, 40, 21);
+}
+#head {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* background-color: bisque; */
+}
+
+.tot {
+  width: 120px; /* تصغير العرض */
+  height: 120px; /* تصغير الطول */
+  border-radius: 50%; /* تخليها دائرية */
+  object-fit: cover; /* تخلي الصورة متظبطه جوه الدايرة */
+}
+#head-one {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffc50f;
+}
+.navBar ul {
+  display: flex;
+  list-style-type: none;
+  gap: 2rem;
+}
+.navBar a {
+  text-decoration: none;
+  color: #ffc50f;
+}
+.navBar a:hover {
+  color: #c2a68c;
+  transition: 0.5s;
+}
+.First {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: url(./photo/74440799_605.jpg) no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+#aboutMe {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#about {
+  display: flex;
+  width: 70%;
+  background-color: #f7f4ea50;
+  min-height: 70vh;
+  border-radius: 10px;
+  font-style: italic;
+  font-size: 20px;
+  color: rgba(0, 0, 0, 0.811);
+}
+#about-one {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+}
+#about-one p {
+  margin-top: 2rem;
+  margin-right: 2rem;
+  margin-left: 2rem;
+}
+#show {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.916);
+}
+/* start carousel  */
+
+.carousel-inner {
+  display: flex;
+  position: relative;
+  display: inline-block;
+}
+.photo {
+  position: absolute;
+  border-radius: 30px;
+}
+.photo img {
+  width: 70rem;
+  height: 40rem;
+  border-radius: 20px;
+  background-size: cover;
+}
+
+/* end  carousel  */
+/* Start Tutankhamun */
+#Tutankhamun {
+  width: 100%;
+  min-height: 100vh;
+  background-color: rgb(56, 40, 21);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.Tutankhamun-one {
+  height: 10rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Tutankhamun-two {
+  height: 30rem;
+  margin: 1rem;
+  justify-content: space-around;
+  display: flex;
+  /* background-color: #fbf3d1; */
+  align-items: center;
+}
+.Tutankhamun-two-1 img {
+  height: 401px;
+  width: 405px;
+  border-radius: 10px;
+}
+.Tutankhamun-two-2 {
+  width: 34%;
+  height: 100%;
+  padding: 2rem;
+  background-color: #f1eedc6e;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.Tutankhamun-two-2 p {
+  text-align: center;
+  color: #ffd700;
+  font-size: 20px;
+  font-family: "Georgia", serif;
+  text-shadow: 1px 1px 5px rgba(255, 215, 0, 0.5);
+}
+/* end Tutankhamun */
+/* start watch */
+#watch {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f1eedc;
+}
+.watch-one {
+  width: 100%;
+  height: 48rem;
+
+}
+video {
+  margin: 30px auto; /* يخليه في النص */
+  width: 27%; /* يخليه مناسب لحجم الصفحة */
+  height: auto;
+  border-radius: 15px; /* زوايا ناعمة */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* ظل ناعم */
+  position: relative;
+  margin-left: 1rem;
+  margin-bottom: 0;
+}
+.overlay {
+  position: absolute;
+  width: 71.5%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  opacity: 0.7; /* شفافية الصورة */
+
+}
+
+/* end watch */
+
+.footer {
+  background-color:rgb(56, 40, 21);
+  color: #fff;
+  padding: 2em;
+  display: flex;
+  
+}
+
+/* start responsive */
+/* ========== الريسبونسف ========== */
+
+/* 📱 موبايل */
+@media (max-width: 600px) {
+ 
+
+
+}
+
+/* 💻 تابلت */
+@media (min-width: 601px) and (max-width: 900px) {
+
+}
+
+
+/* end responsive */
